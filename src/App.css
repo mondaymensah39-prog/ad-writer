@@ -1,0 +1,19 @@
+
+body { margin: 0; font-family: Arial, sans-serif; }
+body { background: #f6f6fc; }
+.app { max-width: 480px; margin: 0 auto; padding: 24px 16px; }
+h1 { color: #1e2761; }
+form { display: flex; flex-direction: column; gap: 12px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #5b6688; }
+input, select { padding: 10px; font-size: 16px; border: 2px solid #cad4fc; border-radius: 8px; }
+button { padding: 12px; font-size: 16px; color: #fff; background: #1e2761; border: 0; border-radius: 8px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.loading { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
+.spinner { width: 22px; height: 22px; border: 3px solid #cad4fc; border-top-color: #1e2761; border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error, .result { margin-top: 16px; padding: 14px; background: #fff; border-radius: 8px; line-height: 1.5; }
+.error { border-left: 6px solid #e11d3c; }   /* Ghana red */
+.result { border-left: 6px solid #006b3f; }  /* Ghana green */
+.dev { margin-top: 32px; font-size: 12px; }
